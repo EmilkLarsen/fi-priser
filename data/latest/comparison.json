@@ -1116,6 +1116,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.5
+  },
+  "min": 13.95,
+  "max": 16.5,
+  "spread_pct": 18.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138876",
   "name": "Allas Stala Rst Lagom 40 Nelio",
   "prices": {
@@ -1173,18 +1185,6 @@
   "min": 12.9,
   "max": 15.0,
   "spread_pct": 16.3,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.1
-  },
-  "min": 13.95,
-  "max": 16.1,
-  "spread_pct": 15.4,
   "match": "exact"
  },
  {
@@ -1548,6 +1548,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 14.4
+  },
+  "min": 13.95,
+  "max": 14.4,
+  "spread_pct": 3.2,
+  "match": "exact"
+ },
+ {
   "key": "ean:3838997911354",
   "name": "Keittioallas Alveus Atrox 30 Carbon Komposiitti",
   "prices": {
@@ -1569,18 +1581,6 @@
   "min": 399.0,
   "max": 409.0,
   "spread_pct": 2.5,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 14.2
-  },
-  "min": 13.95,
-  "max": 14.2,
-  "spread_pct": 1.8,
   "match": "exact"
  },
  {
