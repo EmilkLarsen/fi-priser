@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "detail": {
   "byggmax_fi": {
    "rows": 5903,
@@ -10,7 +10,7 @@
    "complete": false
   },
   "power_fi": {
-   "rows": 35394,
+   "rows": 35370,
    "complete": true
   }
  }
