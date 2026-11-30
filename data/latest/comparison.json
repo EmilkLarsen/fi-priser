@@ -156,18 +156,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:8720169320413",
-  "name": "Kohdevalaisin Philips Hue Runner 3X42 W 1200L 2200 6500K Musta",
-  "prices": {
-   "k_rauta_fi": 229.0,
-   "power_fi": 121.9
-  },
-  "min": 121.9,
-  "max": 229.0,
-  "spread_pct": 87.9,
-  "match": "exact"
- },
- {
   "key": "ean:4008496559671",
   "name": "Alkaliparisto Varta Longlife Power Aa 12Kpl",
   "prices": {
@@ -336,30 +324,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394144788",
-  "name": "Kalusteuuni Electrolux Copp10K Pyrolyysi",
-  "prices": {
-   "k_rauta_fi": 639.0,
-   "power_fi": 432.18
-  },
-  "min": 432.18,
-  "max": 639.0,
-  "spread_pct": 47.9,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394159997",
-  "name": "Jaakaappi Electrolux Era7De18S Integroitava",
-  "prices": {
-   "k_rauta_fi": 949.0,
-   "power_fi": 649.0
-  },
-  "min": 649.0,
-  "max": 949.0,
-  "spread_pct": 46.2,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138371",
   "name": "Allas Stala Ceg5157B Komposiitti",
   "prices": {
@@ -456,6 +420,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394107431",
+  "name": "Astianpesukone Electrolux Esa47220Uw 60Cm Valkoinen",
+  "prices": {
+   "k_rauta_fi": 489.0,
+   "power_fi": 699.0
+  },
+  "min": 489.0,
+  "max": 699.0,
+  "spread_pct": 42.9,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394107561",
   "name": "Astianpesukone Electrolux Esa47220Ux 60Cm Teras",
   "prices": {
@@ -465,18 +441,6 @@
   "min": 559.0,
   "max": 799.0,
   "spread_pct": 42.9,
-  "match": "exact"
- },
- {
-  "key": "ean:7332543996384",
-  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
-  "prices": {
-   "k_rauta_fi": 649.0,
-   "power_fi": 454.41
-  },
-  "min": 454.41,
-  "max": 649.0,
-  "spread_pct": 42.8,
   "match": "exact"
  },
  {
@@ -696,15 +660,39 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394133263",
-  "name": "Jaakaappi Pakastin Electrolux Lna6Le18S Integroitava",
+  "key": "ean:7333394118949",
+  "name": "Kalusteuuni Electrolux Cob402V Valkoinen",
   "prices": {
-   "k_rauta_fi": 779.0,
-   "power_fi": 599.0
+   "k_rauta_fi": 529.0,
+   "power_fi": 399.0
   },
-  "min": 599.0,
-  "max": 779.0,
-  "spread_pct": 30.1,
+  "min": 399.0,
+  "max": 529.0,
+  "spread_pct": 32.6,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394115382",
+  "name": "Kalusteuuni Electrolux Cob402X Teras",
+  "prices": {
+   "k_rauta_fi": 529.0,
+   "power_fi": 399.0
+  },
+  "min": 399.0,
+  "max": 529.0,
+  "spread_pct": 32.6,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394115580",
+  "name": "Kalusteuuni Electrolux Cob500B Musta",
+  "prices": {
+   "k_rauta_fi": 529.0,
+   "power_fi": 399.0
+  },
+  "min": 399.0,
+  "max": 529.0,
+  "spread_pct": 32.6,
   "match": "exact"
  },
  {
@@ -740,6 +728,18 @@
   },
   "min": 19.0,
   "max": 24.45,
+  "spread_pct": 28.7,
+  "match": "exact"
+ },
+ {
+  "key": "ean:3838782780400",
+  "name": "Keittotaso Upo Ui6421Bc Induktio",
+  "prices": {
+   "k_rauta_fi": 359.0,
+   "power_fi": 279.0
+  },
+  "min": 279.0,
+  "max": 359.0,
   "spread_pct": 28.7,
   "match": "exact"
  },
@@ -840,6 +840,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394159997",
+  "name": "Jaakaappi Electrolux Era7De18S Integroitava",
+  "prices": {
+   "k_rauta_fi": 949.0,
+   "power_fi": 1199.0
+  },
+  "min": 949.0,
+  "max": 1199.0,
+  "spread_pct": 26.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:7332543740246",
   "name": "Jaakaappi Electrolux Lxb1Ae13W0 Valkoinen",
   "prices": {
@@ -909,18 +921,6 @@
   "min": 467.0,
   "max": 579.0,
   "spread_pct": 24.0,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394014166",
-  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Xr Teras",
-  "prices": {
-   "k_rauta_fi": 599.0,
-   "power_fi": 483.85
-  },
-  "min": 483.85,
-  "max": 599.0,
-  "spread_pct": 23.8,
   "match": "exact"
  },
  {
@@ -1044,18 +1044,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394014418",
-  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Wr Valkoinen",
-  "prices": {
-   "k_rauta_fi": 569.0,
-   "power_fi": 476.29
-  },
-  "min": 476.29,
-  "max": 569.0,
-  "spread_pct": 19.5,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138838",
   "name": "Allas Stala Lagom 18 50 Kannas Ruostumaton Teras",
   "prices": {
@@ -1116,18 +1104,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.5
-  },
-  "min": 13.95,
-  "max": 16.5,
-  "spread_pct": 18.3,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138876",
   "name": "Allas Stala Rst Lagom 40 Nelio",
   "prices": {
@@ -1161,6 +1137,18 @@
   "min": 165.99,
   "max": 194.0,
   "spread_pct": 16.9,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394109831",
+  "name": "Astianpesukone Electrolux Esa17200Uw 60Cm Valkoinen",
+  "prices": {
+   "k_rauta_fi": 409.0,
+   "power_fi": 350.29
+  },
+  "min": 350.29,
+  "max": 409.0,
+  "spread_pct": 16.8,
   "match": "exact"
  },
  {
@@ -1200,6 +1188,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.0
+  },
+  "min": 13.95,
+  "max": 16.0,
+  "spread_pct": 14.7,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394107493",
   "name": "Astianpesukone Electrolux Ees48400L 60Cm Integroitava",
   "prices": {
@@ -1236,42 +1236,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394115580",
-  "name": "Kalusteuuni Electrolux Cob500B Musta",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 599.0
-  },
-  "min": 529.0,
-  "max": 599.0,
-  "spread_pct": 13.2,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394035536",
-  "name": "Jaakaappi Electrolux Ers3De39W Valkoinen",
-  "prices": {
-   "k_rauta_fi": 589.0,
-   "power_fi": 521.65
-  },
-  "min": 521.65,
-  "max": 589.0,
-  "spread_pct": 12.9,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394107431",
-  "name": "Astianpesukone Electrolux Esa47220Uw 60Cm Valkoinen",
-  "prices": {
-   "k_rauta_fi": 489.0,
-   "power_fi": 549.0
-  },
-  "min": 489.0,
-  "max": 549.0,
-  "spread_pct": 12.3,
-  "match": "exact"
- },
- {
   "key": "ean:4008496747276",
   "name": "Erikoisparisto Varta Lr1Nlady Alkali 2Kpl",
   "prices": {
@@ -1280,6 +1244,18 @@
   },
   "min": 4.45,
   "max": 4.99,
+  "spread_pct": 12.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394133263",
+  "name": "Jaakaappi Pakastin Electrolux Lna6Le18S Integroitava",
+  "prices": {
+   "k_rauta_fi": 779.0,
+   "power_fi": 695.0
+  },
+  "min": 695.0,
+  "max": 779.0,
   "spread_pct": 12.1,
   "match": "exact"
  },
@@ -1316,18 +1292,6 @@
   },
   "min": 8.95,
   "max": 9.9,
-  "spread_pct": 10.6,
-  "match": "exact"
- },
- {
-  "key": "ean:3838782780400",
-  "name": "Keittotaso Upo Ui6421Bc Induktio",
-  "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 397.0
-  },
-  "min": 359.0,
-  "max": 397.0,
   "spread_pct": 10.6,
   "match": "exact"
  },
@@ -1524,42 +1488,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394118949",
-  "name": "Kalusteuuni Electrolux Cob402V Valkoinen",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 549.0
-  },
-  "min": 529.0,
-  "max": 549.0,
-  "spread_pct": 3.8,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394115382",
-  "name": "Kalusteuuni Electrolux Cob402X Teras",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 549.0
-  },
-  "min": 529.0,
-  "max": 549.0,
-  "spread_pct": 3.8,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 14.4
-  },
-  "min": 13.95,
-  "max": 14.4,
-  "spread_pct": 3.2,
-  "match": "exact"
- },
- {
   "key": "ean:3838997911354",
   "name": "Keittioallas Alveus Atrox 30 Carbon Komposiitti",
   "prices": {
@@ -1572,15 +1500,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394109831",
-  "name": "Astianpesukone Electrolux Esa17200Uw 60Cm Valkoinen",
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
   "prices": {
-   "k_rauta_fi": 409.0,
-   "power_fi": 399.0
+   "k_rauta_fi": 13.95,
+   "power_fi": 14.1
   },
-  "min": 399.0,
-  "max": 409.0,
-  "spread_pct": 2.5,
+  "min": 13.95,
+  "max": 14.1,
+  "spread_pct": 1.1,
   "match": "exact"
  },
  {
