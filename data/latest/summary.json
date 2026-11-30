@@ -17,11 +17,7 @@
    "seconds": 15604.1
   },
   "k_rauta_fi": {
-   "products": 9616,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18000.9
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
