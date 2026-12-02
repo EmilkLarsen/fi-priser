@@ -12,18 +12,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:5703347531002",
-  "name": "Aktiivihiilisuodatin Thermex Ks 5352305459",
-  "prices": {
-   "k_rauta_fi": 129.0,
-   "power_fi": 41.0
-  },
-  "min": 41.0,
-  "max": 129.0,
-  "spread_pct": 214.6,
-  "match": "exact"
- },
- {
   "key": "ean:8719514341135",
   "name": "Kattovalaisin Philips Hue Being Musta",
   "prices": {
@@ -57,6 +45,18 @@
   "min": 7.9,
   "max": 19.18,
   "spread_pct": 142.8,
+  "match": "exact"
+ },
+ {
+  "key": "ean:5703347531002",
+  "name": "Aktiivihiilisuodatin Thermex Ks 5352305459",
+  "prices": {
+   "k_rauta_fi": 129.0,
+   "power_fi": 59.0
+  },
+  "min": 59.0,
+  "max": 129.0,
+  "spread_pct": 118.6,
   "match": "exact"
  },
  {
@@ -204,6 +204,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7332543484201",
+  "name": "Keittotaso Electrolux Hoc620X 60Cm Keraaminen Teras",
+  "prices": {
+   "k_rauta_fi": 279.0,
+   "power_fi": 499.0
+  },
+  "min": 279.0,
+  "max": 499.0,
+  "spread_pct": 78.9,
+  "match": "exact"
+ },
+ {
   "key": "ean:4008496550739",
   "name": "Akkuparisto Varta Power C 3000Mah Ladattava 2Kpl",
   "prices": {
@@ -288,18 +300,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496559237",
-  "name": "Alkaliparisto Varta Longlife Power D 2Kpl",
-  "prices": {
-   "k_rauta_fi": 5.95,
-   "power_fi": 3.77
-  },
-  "min": 3.77,
-  "max": 5.95,
-  "spread_pct": 57.8,
-  "match": "exact"
- },
- {
   "key": "ean:6417791137015",
   "name": "Allas Stala Rst Pyykki P59071U Tason Paalle",
   "prices": {
@@ -324,6 +324,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496559237",
+  "name": "Alkaliparisto Varta Longlife Power D 2Kpl",
+  "prices": {
+   "k_rauta_fi": 5.95,
+   "power_fi": 3.9
+  },
+  "min": 3.9,
+  "max": 5.95,
+  "spread_pct": 52.6,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138371",
   "name": "Allas Stala Ceg5157B Komposiitti",
   "prices": {
@@ -345,30 +357,6 @@
   "min": 479.0,
   "max": 699.0,
   "spread_pct": 45.9,
-  "match": "exact"
- },
- {
-  "key": "ean:7090013678245",
-  "name": "Ilmanvaihtoritila Temptech 600X80Mm Musta",
-  "prices": {
-   "k_rauta_fi": 39.0,
-   "power_fi": 27.0
-  },
-  "min": 27.0,
-  "max": 39.0,
-  "spread_pct": 44.4,
-  "match": "exact"
- },
- {
-  "key": "ean:7090013678238",
-  "name": "Ilmanvaihtoritila Temptech 300X80Mm Musta",
-  "prices": {
-   "k_rauta_fi": 39.0,
-   "power_fi": 27.0
-  },
-  "min": 27.0,
-  "max": 39.0,
-  "spread_pct": 44.4,
   "match": "exact"
  },
  {
@@ -444,6 +432,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394144788",
+  "name": "Kalusteuuni Electrolux Copp10K Pyrolyysi",
+  "prices": {
+   "k_rauta_fi": 639.0,
+   "power_fi": 449.0
+  },
+  "min": 449.0,
+  "max": 639.0,
+  "spread_pct": 42.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:6970229250316",
   "name": "Kirkasvalolamppu Beurer Tl95 475X300Mm 13000Lux",
   "prices": {
@@ -480,35 +480,11 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394175720",
-  "name": "Astianpesukone Electrolux E52Ue100Sw",
-  "prices": {
-   "k_rauta_fi": 489.0,
-   "power_fi": 349.0
-  },
-  "min": 349.0,
-  "max": 489.0,
-  "spread_pct": 40.1,
-  "match": "exact"
- },
- {
   "key": "ean:7333394108568",
   "name": "Astianpesukone Electrolux Eea27200L 60Cm Integroitava",
   "prices": {
    "k_rauta_fi": 499.0,
    "power_fi": 699.0
-  },
-  "min": 499.0,
-  "max": 699.0,
-  "spread_pct": 40.1,
-  "match": "exact"
- },
- {
-  "key": "ean:7332543996377",
-  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32U2 Teras",
-  "prices": {
-   "k_rauta_fi": 699.0,
-   "power_fi": 499.0
   },
   "min": 499.0,
   "max": 699.0,
@@ -561,18 +537,6 @@
   "min": 1019.0,
   "max": 1399.0,
   "spread_pct": 37.3,
-  "match": "exact"
- },
- {
-  "key": "ean:8719514327160",
-  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
-  "prices": {
-   "k_rauta_fi": 134.0,
-   "power_fi": 97.9
-  },
-  "min": 97.9,
-  "max": 134.0,
-  "spread_pct": 36.9,
   "match": "exact"
  },
  {
@@ -693,6 +657,42 @@
   "min": 399.0,
   "max": 529.0,
   "spread_pct": 32.6,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394175720",
+  "name": "Astianpesukone Electrolux E52Ue100Sw",
+  "prices": {
+   "k_rauta_fi": 489.0,
+   "power_fi": 372.97
+  },
+  "min": 372.97,
+  "max": 489.0,
+  "spread_pct": 31.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394133263",
+  "name": "Jaakaappi Pakastin Electrolux Lna6Le18S Integroitava",
+  "prices": {
+   "k_rauta_fi": 779.0,
+   "power_fi": 599.0
+  },
+  "min": 599.0,
+  "max": 779.0,
+  "spread_pct": 30.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7332543996384",
+  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
+  "prices": {
+   "k_rauta_fi": 649.0,
+   "power_fi": 499.0
+  },
+  "min": 499.0,
+  "max": 649.0,
+  "spread_pct": 30.1,
   "match": "exact"
  },
  {
@@ -840,18 +840,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394159997",
-  "name": "Jaakaappi Electrolux Era7De18S Integroitava",
-  "prices": {
-   "k_rauta_fi": 949.0,
-   "power_fi": 1199.0
-  },
-  "min": 949.0,
-  "max": 1199.0,
-  "spread_pct": 26.3,
-  "match": "exact"
- },
- {
   "key": "ean:7332543740246",
   "name": "Jaakaappi Electrolux Lxb1Ae13W0 Valkoinen",
   "prices": {
@@ -924,6 +912,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394014166",
+  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Xr Teras",
+  "prices": {
+   "k_rauta_fi": 599.0,
+   "power_fi": 483.85
+  },
+  "min": 483.85,
+  "max": 599.0,
+  "spread_pct": 23.8,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791133031",
   "name": "Allas Stala Jazz P 40Pt 5922054 Rst",
   "prices": {
@@ -957,6 +957,18 @@
   "min": 310.0,
   "max": 379.0,
   "spread_pct": 22.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.99
+  },
+  "min": 13.95,
+  "max": 16.99,
+  "spread_pct": 21.8,
   "match": "exact"
  },
  {
@@ -1008,6 +1020,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394159997",
+  "name": "Jaakaappi Electrolux Era7De18S Integroitava",
+  "prices": {
+   "k_rauta_fi": 949.0,
+   "power_fi": 783.0
+  },
+  "min": 783.0,
+  "max": 949.0,
+  "spread_pct": 21.2,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138821",
   "name": "Keittioallas Stala Lagom 18 34 Rst",
   "prices": {
@@ -1041,6 +1065,18 @@
   "min": 450.0,
   "max": 539.0,
   "spread_pct": 19.8,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394014418",
+  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Wr Valkoinen",
+  "prices": {
+   "k_rauta_fi": 569.0,
+   "power_fi": 476.29
+  },
+  "min": 476.29,
+  "max": 569.0,
+  "spread_pct": 19.5,
   "match": "exact"
  },
  {
@@ -1188,18 +1224,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.0
-  },
-  "min": 13.95,
-  "max": 16.0,
-  "spread_pct": 14.7,
-  "match": "exact"
- },
- {
   "key": "ean:7333394107493",
   "name": "Astianpesukone Electrolux Ees48400L 60Cm Integroitava",
   "prices": {
@@ -1224,6 +1248,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7332543996377",
+  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32U2 Teras",
+  "prices": {
+   "k_rauta_fi": 699.0,
+   "power_fi": 799.0
+  },
+  "min": 699.0,
+  "max": 799.0,
+  "spread_pct": 14.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138883",
   "name": "Allas Stala Rst Lagom 50 Tilava",
   "prices": {
@@ -1236,6 +1272,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394035536",
+  "name": "Jaakaappi Electrolux Ers3De39W Valkoinen",
+  "prices": {
+   "k_rauta_fi": 589.0,
+   "power_fi": 521.65
+  },
+  "min": 521.65,
+  "max": 589.0,
+  "spread_pct": 12.9,
+  "match": "exact"
+ },
+ {
   "key": "ean:4008496747276",
   "name": "Erikoisparisto Varta Lr1Nlady Alkali 2Kpl",
   "prices": {
@@ -1244,18 +1292,6 @@
   },
   "min": 4.45,
   "max": 4.99,
-  "spread_pct": 12.1,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394133263",
-  "name": "Jaakaappi Pakastin Electrolux Lna6Le18S Integroitava",
-  "prices": {
-   "k_rauta_fi": 779.0,
-   "power_fi": 695.0
-  },
-  "min": 695.0,
-  "max": 779.0,
   "spread_pct": 12.1,
   "match": "exact"
  },
@@ -1341,18 +1377,6 @@
   "min": 35.99,
   "max": 39.0,
   "spread_pct": 8.4,
-  "match": "exact"
- },
- {
-  "key": "ean:7332543484201",
-  "name": "Keittotaso Electrolux Hoc620X 60Cm Keraaminen Teras",
-  "prices": {
-   "k_rauta_fi": 279.0,
-   "power_fi": 299.0
-  },
-  "min": 279.0,
-  "max": 299.0,
-  "spread_pct": 7.2,
   "match": "exact"
  },
  {
@@ -1461,6 +1485,18 @@
   "min": 19.0,
   "max": 19.95,
   "spread_pct": 5.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:8719514327160",
+  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
+  "prices": {
+   "k_rauta_fi": 134.0,
+   "power_fi": 139.9
+  },
+  "min": 134.0,
+  "max": 139.9,
+  "spread_pct": 4.4,
   "match": "exact"
  },
  {
@@ -1592,6 +1628,30 @@
   },
   "min": 149.0,
   "max": 149.0,
+  "spread_pct": 0.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7090013678245",
+  "name": "Ilmanvaihtoritila Temptech 600X80Mm Musta",
+  "prices": {
+   "k_rauta_fi": 39.0,
+   "power_fi": 39.0
+  },
+  "min": 39.0,
+  "max": 39.0,
+  "spread_pct": 0.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7090013678238",
+  "name": "Ilmanvaihtoritila Temptech 300X80Mm Musta",
+  "prices": {
+   "k_rauta_fi": 39.0,
+   "power_fi": 39.0
+  },
+  "min": 39.0,
+  "max": 39.0,
   "spread_pct": 0.0,
   "match": "exact"
  },
