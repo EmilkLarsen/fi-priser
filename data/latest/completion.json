@@ -2,8 +2,8 @@
  "date": "2026-12-02",
  "detail": {
   "byggmax_fi": {
-   "rows": 5903,
-   "complete": false
+   "rows": 5877,
+   "complete": true
   },
   "k_rauta_fi": {
    "rows": 27994,
