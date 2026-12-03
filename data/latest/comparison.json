@@ -204,18 +204,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543484201",
-  "name": "Keittotaso Electrolux Hoc620X 60Cm Keraaminen Teras",
-  "prices": {
-   "k_rauta_fi": 279.0,
-   "power_fi": 499.0
-  },
-  "min": 279.0,
-  "max": 499.0,
-  "spread_pct": 78.9,
-  "match": "exact"
- },
- {
   "key": "ean:4008496550739",
   "name": "Akkuparisto Varta Power C 3000Mah Ladattava 2Kpl",
   "prices": {
@@ -360,18 +348,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543828685",
-  "name": "Keittotaso Electrolux Hoi624S 60Cm Induktio",
-  "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 249.0
-  },
-  "min": 249.0,
-  "max": 359.0,
-  "spread_pct": 44.2,
-  "match": "exact"
- },
- {
   "key": "ean:3838782734847",
   "name": "Jaakaappipakastin Upo Ucn62Ew Valkoinen",
   "prices": {
@@ -405,18 +381,6 @@
   "min": 341.46,
   "max": 489.0,
   "spread_pct": 43.2,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394107431",
-  "name": "Astianpesukone Electrolux Esa47220Uw 60Cm Valkoinen",
-  "prices": {
-   "k_rauta_fi": 489.0,
-   "power_fi": 699.0
-  },
-  "min": 489.0,
-  "max": 699.0,
-  "spread_pct": 42.9,
   "match": "exact"
  },
  {
@@ -672,18 +636,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394133263",
-  "name": "Jaakaappi Pakastin Electrolux Lna6Le18S Integroitava",
-  "prices": {
-   "k_rauta_fi": 779.0,
-   "power_fi": 599.0
-  },
-  "min": 599.0,
-  "max": 779.0,
-  "spread_pct": 30.1,
-  "match": "exact"
- },
- {
   "key": "ean:7332543996384",
   "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
   "prices": {
@@ -897,6 +849,18 @@
   "min": 35.99,
   "max": 44.9,
   "spread_pct": 24.8,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7332543484201",
+  "name": "Keittotaso Electrolux Hoc620X 60Cm Keraaminen Teras",
+  "prices": {
+   "k_rauta_fi": 279.0,
+   "power_fi": 224.28
+  },
+  "min": 224.28,
+  "max": 279.0,
+  "spread_pct": 24.4,
   "match": "exact"
  },
  {
@@ -1224,6 +1188,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394035550",
+  "name": "Jaakaappi Electrolux Ers3De39X Teras",
+  "prices": {
+   "k_rauta_fi": 639.0,
+   "power_fi": 554.41
+  },
+  "min": 554.41,
+  "max": 639.0,
+  "spread_pct": 15.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394107493",
   "name": "Astianpesukone Electrolux Ees48400L 60Cm Integroitava",
   "prices": {
@@ -1284,6 +1260,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394107431",
+  "name": "Astianpesukone Electrolux Esa47220Uw 60Cm Valkoinen",
+  "prices": {
+   "k_rauta_fi": 489.0,
+   "power_fi": 549.0
+  },
+  "min": 489.0,
+  "max": 549.0,
+  "spread_pct": 12.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:4008496747276",
   "name": "Erikoisparisto Varta Lr1Nlady Alkali 2Kpl",
   "prices": {
@@ -1292,6 +1280,18 @@
   },
   "min": 4.45,
   "max": 4.99,
+  "spread_pct": 12.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394133263",
+  "name": "Jaakaappi Pakastin Electrolux Lna6Le18S Integroitava",
+  "prices": {
+   "k_rauta_fi": 779.0,
+   "power_fi": 695.0
+  },
+  "min": 695.0,
+  "max": 779.0,
   "spread_pct": 12.1,
   "match": "exact"
  },
@@ -1428,6 +1428,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 14.8
+  },
+  "min": 13.95,
+  "max": 14.8,
+  "spread_pct": 6.1,
+  "match": "exact"
+ },
+ {
   "key": "ean:4054278975818",
   "name": "Hoyrypesuri Karcher Sc 1",
   "prices": {
@@ -1512,15 +1524,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394035550",
-  "name": "Jaakaappi Electrolux Ers3De39X Teras",
+  "key": "ean:7332543828685",
+  "name": "Keittotaso Electrolux Hoi624S 60Cm Induktio",
   "prices": {
-   "k_rauta_fi": 639.0,
-   "power_fi": 664.0
+   "k_rauta_fi": 359.0,
+   "power_fi": 349.0
   },
-  "min": 639.0,
-  "max": 664.0,
-  "spread_pct": 3.9,
+  "min": 349.0,
+  "max": 359.0,
+  "spread_pct": 2.9,
   "match": "exact"
  },
  {
@@ -1533,18 +1545,6 @@
   "min": 389.0,
   "max": 399.0,
   "spread_pct": 2.6,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 14.1
-  },
-  "min": 13.95,
-  "max": 14.1,
-  "spread_pct": 1.1,
   "match": "exact"
  },
  {
