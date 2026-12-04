@@ -1116,6 +1116,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:5708516815419",
+  "name": "Keittiohana Damixa Pine 17061",
+  "prices": {
+   "k_rauta_fi": 191.29,
+   "power_fi": 225.0
+  },
+  "min": 191.29,
+  "max": 225.0,
+  "spread_pct": 17.6,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791162314",
   "name": "Jatelajittelu Biokansi Vaihtosuodatin X4",
   "prices": {
@@ -1308,18 +1320,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:5708516815419",
-  "name": "Keittiohana Damixa Pine 17061",
-  "prices": {
-   "k_rauta_fi": 191.29,
-   "power_fi": 171.97
-  },
-  "min": 171.97,
-  "max": 191.29,
-  "spread_pct": 11.2,
-  "match": "exact"
- },
- {
   "key": "ean:4008496067275",
   "name": "Alkaliparisto Varta Longlife Power Aa 12 Kpl",
   "prices": {
@@ -1425,18 +1425,6 @@
   "min": 262.0,
   "max": 279.0,
   "spread_pct": 6.5,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 14.8
-  },
-  "min": 13.95,
-  "max": 14.8,
-  "spread_pct": 6.1,
   "match": "exact"
  },
  {
@@ -1569,6 +1557,18 @@
   "min": 6.9,
   "max": 6.95,
   "spread_pct": 0.7,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 13.9
+  },
+  "min": 13.9,
+  "max": 13.95,
+  "spread_pct": 0.4,
   "match": "exact"
  },
  {
