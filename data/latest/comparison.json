@@ -36,18 +36,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:8718699789220",
-  "name": "Kaukosaadin Wiz Wizmote",
-  "prices": {
-   "k_rauta_fi": 19.18,
-   "power_fi": 7.9
-  },
-  "min": 7.9,
-  "max": 19.18,
-  "spread_pct": 142.8,
-  "match": "exact"
- },
- {
   "key": "ean:5703347531002",
   "name": "Aktiivihiilisuodatin Thermex Ks 5352305459",
   "prices": {
@@ -213,6 +201,18 @@
   "min": 10.1,
   "max": 18.0,
   "spread_pct": 78.2,
+  "match": "exact"
+ },
+ {
+  "key": "ean:3838997911354",
+  "name": "Keittioallas Alveus Atrox 30 Carbon Komposiitti",
+  "prices": {
+   "k_rauta_fi": 399.0,
+   "power_fi": 224.34
+  },
+  "min": 224.34,
+  "max": 399.0,
+  "spread_pct": 77.9,
   "match": "exact"
  },
  {
@@ -1524,15 +1524,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:3838997911354",
-  "name": "Keittioallas Alveus Atrox 30 Carbon Komposiitti",
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
   "prices": {
-   "k_rauta_fi": 399.0,
-   "power_fi": 389.0
+   "k_rauta_fi": 13.95,
+   "power_fi": 14.3
   },
-  "min": 389.0,
-  "max": 399.0,
-  "spread_pct": 2.6,
+  "min": 13.95,
+  "max": 14.3,
+  "spread_pct": 2.5,
   "match": "exact"
  },
  {
@@ -1557,18 +1557,6 @@
   "min": 6.9,
   "max": 6.95,
   "spread_pct": 0.7,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 13.9
-  },
-  "min": 13.9,
-  "max": 13.95,
-  "spread_pct": 0.4,
   "match": "exact"
  },
  {
@@ -1652,18 +1640,6 @@
   },
   "min": 39.0,
   "max": 39.0,
-  "spread_pct": 0.0,
-  "match": "exact"
- },
- {
-  "key": "ean:4054278475110",
-  "name": "Jaaraappa Karcher Edi 4 Akkukayttoinen",
-  "prices": {
-   "k_rauta_fi": 39.9,
-   "power_fi": 39.9
-  },
-  "min": 39.9,
-  "max": 39.9,
   "spread_pct": 0.0,
   "match": "exact"
  }
