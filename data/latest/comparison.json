@@ -384,6 +384,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394107431",
+  "name": "Astianpesukone Electrolux Esa47220Uw 60Cm Valkoinen",
+  "prices": {
+   "k_rauta_fi": 489.0,
+   "power_fi": 699.0
+  },
+  "min": 489.0,
+  "max": 699.0,
+  "spread_pct": 42.9,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394107561",
   "name": "Astianpesukone Electrolux Esa47220Ux 60Cm Teras",
   "prices": {
@@ -1008,6 +1020,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7332543828685",
+  "name": "Keittotaso Electrolux Hoi624S 60Cm Induktio",
+  "prices": {
+   "k_rauta_fi": 359.0,
+   "power_fi": 299.0
+  },
+  "min": 299.0,
+  "max": 359.0,
+  "spread_pct": 20.1,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138784",
   "name": "Allas Stala Lyria L50 60 Rst",
   "prices": {
@@ -1200,18 +1224,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394035550",
-  "name": "Jaakaappi Electrolux Ers3De39X Teras",
-  "prices": {
-   "k_rauta_fi": 639.0,
-   "power_fi": 554.41
-  },
-  "min": 554.41,
-  "max": 639.0,
-  "spread_pct": 15.3,
-  "match": "exact"
- },
- {
   "key": "ean:7333394107493",
   "name": "Astianpesukone Electrolux Ees48400L 60Cm Integroitava",
   "prices": {
@@ -1269,18 +1281,6 @@
   "min": 521.65,
   "max": 589.0,
   "spread_pct": 12.9,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394107431",
-  "name": "Astianpesukone Electrolux Esa47220Uw 60Cm Valkoinen",
-  "prices": {
-   "k_rauta_fi": 489.0,
-   "power_fi": 549.0
-  },
-  "min": 489.0,
-  "max": 549.0,
-  "spread_pct": 12.3,
   "match": "exact"
  },
  {
@@ -1464,18 +1464,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 14.7
-  },
-  "min": 13.95,
-  "max": 14.7,
-  "spread_pct": 5.4,
-  "match": "exact"
- },
- {
   "key": "ean:8719514326729",
   "name": "Kattovalaisin Philips Panel 36W 27K Valkoinen",
   "prices": {
@@ -1524,15 +1512,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543828685",
-  "name": "Keittotaso Electrolux Hoi624S 60Cm Induktio",
+  "key": "ean:7333394035550",
+  "name": "Jaakaappi Electrolux Ers3De39X Teras",
   "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 349.0
+   "k_rauta_fi": 639.0,
+   "power_fi": 664.0
   },
-  "min": 349.0,
-  "max": 359.0,
-  "spread_pct": 2.9,
+  "min": 639.0,
+  "max": 664.0,
+  "spread_pct": 3.9,
   "match": "exact"
  },
  {
@@ -1557,6 +1545,18 @@
   "min": 6.9,
   "max": 6.95,
   "spread_pct": 0.7,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 13.9
+  },
+  "min": 13.9,
+  "max": 13.95,
+  "spread_pct": 0.4,
   "match": "exact"
  },
  {
