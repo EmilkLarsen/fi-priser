@@ -636,18 +636,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394175720",
-  "name": "Astianpesukone Electrolux E52Ue100Sw",
-  "prices": {
-   "k_rauta_fi": 489.0,
-   "power_fi": 372.97
-  },
-  "min": 372.97,
-  "max": 489.0,
-  "spread_pct": 31.1,
-  "match": "exact"
- },
- {
   "key": "ean:7332543996384",
   "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
   "prices": {
@@ -1284,6 +1272,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394175720",
+  "name": "Astianpesukone Electrolux E52Ue100Sw",
+  "prices": {
+   "k_rauta_fi": 489.0,
+   "power_fi": 549.0
+  },
+  "min": 489.0,
+  "max": 549.0,
+  "spread_pct": 12.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:4008496747276",
   "name": "Erikoisparisto Varta Lr1Nlady Alkali 2Kpl",
   "prices": {
@@ -1428,6 +1428,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 14.8
+  },
+  "min": 13.95,
+  "max": 14.8,
+  "spread_pct": 6.1,
+  "match": "exact"
+ },
+ {
   "key": "ean:4054278975818",
   "name": "Hoyrypesuri Karcher Sc 1",
   "prices": {
@@ -1545,18 +1557,6 @@
   "min": 6.9,
   "max": 6.95,
   "spread_pct": 0.7,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 13.9
-  },
-  "min": 13.9,
-  "max": 13.95,
-  "spread_pct": 0.4,
   "match": "exact"
  },
  {
