@@ -1308,6 +1308,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394080147",
+  "name": "Aktiivihiilisuodatin Electrolux Mcfb82St",
+  "prices": {
+   "k_rauta_fi": 39.0,
+   "power_fi": 35.99
+  },
+  "min": 35.99,
+  "max": 39.0,
+  "spread_pct": 8.4,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138791",
   "name": "Allas Stala Ceg40 50B Komposiitti",
   "prices": {
@@ -1497,18 +1509,6 @@
   "min": 639.0,
   "max": 664.0,
   "spread_pct": 3.9,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394080147",
-  "name": "Aktiivihiilisuodatin Electrolux Mcfb82St",
-  "prices": {
-   "k_rauta_fi": 39.0,
-   "power_fi": 39.99
-  },
-  "min": 39.0,
-  "max": 39.99,
-  "spread_pct": 2.5,
   "match": "exact"
  },
  {
