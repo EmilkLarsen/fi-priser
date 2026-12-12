@@ -1,27 +1,27 @@
 {
  "date": "2026-12-12",
- "total_rows": 69076,
+ "total_rows": 69049,
  "chains": {
-  "power_fi": {
-   "products": 34375,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 41,
-   "seconds": 15571.3
-  },
   "byggmax_fi": {
-   "products": 11660,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 10,
-   "seconds": 5489.0
-  },
-  "k_rauta_fi": {
-   "products": 4472,
+   "products": 11662,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18037.4
+   "seconds": 5296.1
+  },
+  "power_fi": {
+   "products": 33317,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 38,
+   "seconds": 18001.3
+  },
+  "k_rauta_fi": {
+   "products": 8598,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 18071.1
   }
  }
 }
