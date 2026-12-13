@@ -1260,6 +1260,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 15.1
+  },
+  "min": 13.95,
+  "max": 15.1,
+  "spread_pct": 8.2,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138791",
   "name": "Allas Stala Ceg40 50B Komposiitti",
   "prices": {
@@ -1329,18 +1341,6 @@
   "min": 262.0,
   "max": 279.0,
   "spread_pct": 6.5,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 14.8
-  },
-  "min": 13.95,
-  "max": 14.8,
-  "spread_pct": 6.1,
   "match": "exact"
  },
  {
