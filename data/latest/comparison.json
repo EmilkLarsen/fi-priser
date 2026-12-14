@@ -1,5 +1,17 @@
 [
  {
+  "key": "ean:5060568342368",
+  "name": "Esiliina Ooni Pizzaiolo Apron Musta",
+  "prices": {
+   "k_rauta_fi": 9.99,
+   "power_fi": 54.9
+  },
+  "min": 9.99,
+  "max": 54.9,
+  "spread_pct": 449.5,
+  "match": "exact"
+ },
+ {
   "key": "ean:8719514341135",
   "name": "Kattovalaisin Philips Hue Being Musta",
   "prices": {
@@ -12,15 +24,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:5060568342368",
-  "name": "Esiliina Ooni Pizzaiolo Apron Musta",
+  "key": "ean:7320896010970",
+  "name": "Kaukosaadin Housegard System1 Rc400 868Mhz",
   "prices": {
-   "k_rauta_fi": 9.99,
-   "power_fi": 24.9
+   "k_rauta_fi": 15.0,
+   "power_fi": 35.0
   },
-  "min": 9.99,
-  "max": 24.9,
-  "spread_pct": 149.2,
+  "min": 15.0,
+  "max": 35.0,
+  "spread_pct": 133.3,
   "match": "exact"
  },
  {
@@ -156,18 +168,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496559312",
-  "name": "Alkaliparisto Varta Longlife Power C 2Kpl",
-  "prices": {
-   "k_rauta_fi": 5.5,
-   "power_fi": 2.99
-  },
-  "min": 2.99,
-  "max": 5.5,
-  "spread_pct": 83.9,
-  "match": "exact"
- },
- {
   "key": "ean:7333394047973",
   "name": "Hiilisuodatin Electrolux Mcfb88 Tasotuulettimelle",
   "prices": {
@@ -228,18 +228,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496559237",
-  "name": "Alkaliparisto Varta Longlife Power D 2Kpl",
-  "prices": {
-   "k_rauta_fi": 5.95,
-   "power_fi": 3.9
-  },
-  "min": 3.9,
-  "max": 5.95,
-  "spread_pct": 52.6,
-  "match": "exact"
- },
- {
   "key": "ean:7333394146386",
   "name": "Jaakaappi Electrolux Lfs3Se82R",
   "prices": {
@@ -249,18 +237,6 @@
   "min": 479.0,
   "max": 699.0,
   "spread_pct": 45.9,
-  "match": "exact"
- },
- {
-  "key": "ean:3838782734847",
-  "name": "Jaakaappipakastin Upo Ucn62Ew Valkoinen",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 369.0
-  },
-  "min": 369.0,
-  "max": 529.0,
-  "spread_pct": 43.4,
   "match": "exact"
  },
  {
@@ -528,6 +504,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:3838782734847",
+  "name": "Jaakaappipakastin Upo Ucn62Ew Valkoinen",
+  "prices": {
+   "k_rauta_fi": 529.0,
+   "power_fi": 399.0
+  },
+  "min": 399.0,
+  "max": 529.0,
+  "spread_pct": 32.6,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394118949",
   "name": "Kalusteuuni Electrolux Cob402V Valkoinen",
   "prices": {
@@ -669,6 +657,18 @@
   "min": 706.0,
   "max": 899.0,
   "spread_pct": 27.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496559312",
+  "name": "Alkaliparisto Varta Longlife Power C 2Kpl",
+  "prices": {
+   "k_rauta_fi": 5.5,
+   "power_fi": 6.99
+  },
+  "min": 5.5,
+  "max": 6.99,
+  "spread_pct": 27.1,
   "match": "exact"
  },
  {
@@ -1029,18 +1029,6 @@
   "min": 549.0,
   "max": 639.0,
   "spread_pct": 16.4,
-  "match": "exact"
- },
- {
-  "key": "ean:7320896010970",
-  "name": "Kaukosaadin Housegard System1 Rc400 868Mhz",
-  "prices": {
-   "k_rauta_fi": 15.0,
-   "power_fi": 12.9
-  },
-  "min": 12.9,
-  "max": 15.0,
-  "spread_pct": 16.3,
   "match": "exact"
  },
  {
@@ -1545,6 +1533,18 @@
   "min": 4.95,
   "max": 4.99,
   "spread_pct": 0.8,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496559237",
+  "name": "Alkaliparisto Varta Longlife Power D 2Kpl",
+  "prices": {
+   "k_rauta_fi": 5.95,
+   "power_fi": 5.99
+  },
+  "min": 5.95,
+  "max": 5.99,
+  "spread_pct": 0.7,
   "match": "exact"
  },
  {
