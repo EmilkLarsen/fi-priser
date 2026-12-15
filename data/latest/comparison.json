@@ -1224,6 +1224,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 15.3
+  },
+  "min": 13.95,
+  "max": 15.3,
+  "spread_pct": 9.7,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138838",
   "name": "Allas Stala Lagom 18 50 Kannas Ruostumaton Teras",
   "prices": {
@@ -1245,18 +1257,6 @@
   "min": 35.99,
   "max": 39.0,
   "spread_pct": 8.4,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 15.1
-  },
-  "min": 13.95,
-  "max": 15.1,
-  "spread_pct": 8.2,
   "match": "exact"
  },
  {
