@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "chains": {
   "k_rauta_fi": {
-   "products": 27657,
+   "products": 5791,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 206,
-   "seconds": 11300.3
+   "expired": 0,
+   "seconds": 18038.2
   }
  }
 }
