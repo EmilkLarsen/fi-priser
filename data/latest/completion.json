@@ -1,16 +1,16 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "detail": {
   "byggmax_fi": {
    "rows": 5857,
    "complete": true
   },
   "k_rauta_fi": {
-   "rows": 28304,
+   "rows": 28391,
    "complete": false
   },
   "power_fi": {
-   "rows": 34959,
+   "rows": 35003,
    "complete": true
   }
  }
