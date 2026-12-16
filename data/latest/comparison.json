@@ -612,6 +612,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 17.9
+  },
+  "min": 13.95,
+  "max": 17.9,
+  "spread_pct": 28.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791162307",
   "name": "Jatelajittelu Biokansi 10L Astiaan 23X17845Cm Y1240",
   "prices": {
@@ -644,6 +656,18 @@
   },
   "min": 359.99,
   "max": 459.0,
+  "spread_pct": 27.5,
+  "match": "exact"
+ },
+ {
+  "key": "ean:6417791154227",
+  "name": "Koripohjaventtiilin Sihti Stala Y 1109",
+  "prices": {
+   "k_rauta_fi": 16.45,
+   "power_fi": 12.9
+  },
+  "min": 12.9,
+  "max": 16.45,
   "spread_pct": 27.5,
   "match": "exact"
  },
@@ -1221,18 +1245,6 @@
   "min": 4.45,
   "max": 4.9,
   "spread_pct": 10.1,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 15.3
-  },
-  "min": 13.95,
-  "max": 15.3,
-  "spread_pct": 9.7,
   "match": "exact"
  },
  {
