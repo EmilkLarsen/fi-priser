@@ -1128,6 +1128,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:8719514327160",
+  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
+  "prices": {
+   "k_rauta_fi": 134.0,
+   "power_fi": 118.0
+  },
+  "min": 118.0,
+  "max": 134.0,
+  "spread_pct": 13.6,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394035536",
   "name": "Jaakaappi Electrolux Ers3De39W Valkoinen",
   "prices": {
@@ -1437,18 +1449,6 @@
   "min": 323.99,
   "max": 339.0,
   "spread_pct": 4.6,
-  "match": "exact"
- },
- {
-  "key": "ean:8719514327160",
-  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
-  "prices": {
-   "k_rauta_fi": 134.0,
-   "power_fi": 139.9
-  },
-  "min": 134.0,
-  "max": 139.9,
-  "spread_pct": 4.4,
   "match": "exact"
  },
  {
