@@ -2,8 +2,12 @@
  "date": "2026-12-16",
  "total_rows": 69251,
  "chains": {
-  "k_rauta_fi": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+  "power_fi": {
+   "products": 34266,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 15576.2
   },
   "byggmax_fi": {
    "products": 11662,
@@ -12,12 +16,8 @@
    "expired": 0,
    "seconds": 5309.4
   },
-  "power_fi": {
-   "products": 34266,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 15576.2
+  "k_rauta_fi": {
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
