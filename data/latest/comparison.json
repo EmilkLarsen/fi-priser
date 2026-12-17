@@ -840,18 +840,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.99
-  },
-  "min": 13.95,
-  "max": 16.99,
-  "spread_pct": 21.8,
-  "match": "exact"
- },
- {
   "key": "ean:7332543740123",
   "name": "Jaakaappi Electrolux Lxb1Se11W0 Valkoinen",
   "prices": {
@@ -1065,6 +1053,18 @@
   "min": 424.0,
   "max": 489.0,
   "spread_pct": 15.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.0
+  },
+  "min": 13.95,
+  "max": 16.0,
+  "spread_pct": 14.7,
   "match": "exact"
  },
  {
