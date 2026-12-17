@@ -612,18 +612,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 17.9
-  },
-  "min": 13.95,
-  "max": 17.9,
-  "spread_pct": 28.3,
-  "match": "exact"
- },
- {
   "key": "ean:6417791162307",
   "name": "Jatelajittelu Biokansi 10L Astiaan 23X17845Cm Y1240",
   "prices": {
@@ -1221,6 +1209,18 @@
   "min": 259.99,
   "max": 289.0,
   "spread_pct": 11.2,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 15.5
+  },
+  "min": 13.95,
+  "max": 15.5,
+  "spread_pct": 11.1,
   "match": "exact"
  },
  {
