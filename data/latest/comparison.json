@@ -192,6 +192,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7332543484201",
+  "name": "Keittotaso Electrolux Hoc620X 60Cm Keraaminen Teras",
+  "prices": {
+   "k_rauta_fi": 279.0,
+   "power_fi": 499.0
+  },
+  "min": 279.0,
+  "max": 499.0,
+  "spread_pct": 78.9,
+  "match": "exact"
+ },
+ {
   "key": "ean:4050300958019",
   "name": "Kodinkonelamppu Osram 15W E14 2Kpl",
   "prices": {
@@ -213,18 +225,6 @@
   "min": 749.0,
   "max": 1199.0,
   "spread_pct": 60.1,
-  "match": "exact"
- },
- {
-  "key": "ean:6438171902757",
-  "name": "Hiilisuodatin Savo Hs 49",
-  "prices": {
-   "k_rauta_fi": 24.45,
-   "power_fi": 16.0
-  },
-  "min": 16.0,
-  "max": 24.45,
-  "spread_pct": 52.8,
   "match": "exact"
  },
  {
@@ -256,9 +256,9 @@
   "name": "Keittotaso Electrolux Hoi630Mf 60Cm Induktio",
   "prices": {
    "k_rauta_fi": 489.0,
-   "power_fi": 341.46
+   "power_fi": 341.47
   },
-  "min": 341.46,
+  "min": 341.47,
   "max": 489.0,
   "spread_pct": 43.2,
   "match": "exact"
@@ -444,18 +444,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:3838997911354",
-  "name": "Keittioallas Alveus Atrox 30 Carbon Komposiitti",
-  "prices": {
-   "k_rauta_fi": 399.0,
-   "power_fi": 297.99
-  },
-  "min": 297.99,
-  "max": 399.0,
-  "spread_pct": 33.9,
-  "match": "exact"
- },
- {
   "key": "ean:5708516823209",
   "name": "Keittiohana Damixa 7408100 Silhouet Pkv",
   "prices": {
@@ -568,9 +556,9 @@
   "name": "Keittotaso Electrolux Hoc336F 30Cm Keraaminen",
   "prices": {
    "k_rauta_fi": 249.0,
-   "power_fi": 191.52
+   "power_fi": 191.53
   },
-  "min": 191.52,
+  "min": 191.53,
   "max": 249.0,
   "spread_pct": 30.0,
   "match": "exact"
@@ -588,18 +576,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:6438171902726",
-  "name": "Hiilisuodatin Savo Hs 46",
-  "prices": {
-   "k_rauta_fi": 24.45,
-   "power_fi": 19.0
-  },
-  "min": 19.0,
-  "max": 24.45,
-  "spread_pct": 28.7,
-  "match": "exact"
- },
- {
   "key": "ean:3838782780400",
   "name": "Keittotaso Upo Ui6421Bc Induktio",
   "prices": {
@@ -609,6 +585,18 @@
   "min": 279.0,
   "max": 359.0,
   "spread_pct": 28.7,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 17.9
+  },
+  "min": 13.95,
+  "max": 17.9,
+  "spread_pct": 28.3,
   "match": "exact"
  },
  {
@@ -744,6 +732,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:5708516815419",
+  "name": "Keittiohana Damixa Pine 17061",
+  "prices": {
+   "k_rauta_fi": 191.29,
+   "power_fi": 240.0
+  },
+  "min": 191.29,
+  "max": 240.0,
+  "spread_pct": 25.5,
+  "match": "exact"
+ },
+ {
   "key": "ean:8720169265608",
   "name": "Aurinkokennovalaisin Philips Fyve 200Lm 2700K 15W Musta",
   "prices": {
@@ -780,18 +780,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543484201",
-  "name": "Keittotaso Electrolux Hoc620X 60Cm Keraaminen Teras",
-  "prices": {
-   "k_rauta_fi": 279.0,
-   "power_fi": 224.28
-  },
-  "min": 224.28,
-  "max": 279.0,
-  "spread_pct": 24.4,
-  "match": "exact"
- },
- {
   "key": "ean:7332543738366",
   "name": "Astianpesukone Electrolux Eeq42200L 45Cm Integroitava",
   "prices": {
@@ -804,15 +792,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394014166",
-  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Xr Teras",
+  "key": "ean:6417791138791",
+  "name": "Allas Stala Ceg40 50B Komposiitti",
   "prices": {
-   "k_rauta_fi": 599.0,
-   "power_fi": 483.85
+   "k_rauta_fi": 349.0,
+   "power_fi": 430.0
   },
-  "min": 483.85,
-  "max": 599.0,
-  "spread_pct": 23.8,
+  "min": 349.0,
+  "max": 430.0,
+  "spread_pct": 23.2,
   "match": "exact"
  },
  {
@@ -948,6 +936,30 @@
   "match": "exact"
  },
  {
+  "key": "ean:6438171902726",
+  "name": "Hiilisuodatin Savo Hs 46",
+  "prices": {
+   "k_rauta_fi": 24.45,
+   "power_fi": 29.0
+  },
+  "min": 24.45,
+  "max": 29.0,
+  "spread_pct": 18.6,
+  "match": "exact"
+ },
+ {
+  "key": "ean:6438171902757",
+  "name": "Hiilisuodatin Savo Hs 49",
+  "prices": {
+   "k_rauta_fi": 24.45,
+   "power_fi": 29.0
+  },
+  "min": 24.45,
+  "max": 29.0,
+  "spread_pct": 18.6,
+  "match": "exact"
+ },
+ {
   "key": "ean:6438171902733",
   "name": "Hiilisuodatin Savo Hs 47",
   "prices": {
@@ -981,18 +993,6 @@
   "min": 59.0,
   "max": 69.9,
   "spread_pct": 18.5,
-  "match": "exact"
- },
- {
-  "key": "ean:5708516815419",
-  "name": "Keittiohana Damixa Pine 17061",
-  "prices": {
-   "k_rauta_fi": 191.29,
-   "power_fi": 225.0
-  },
-  "min": 191.29,
-  "max": 225.0,
-  "spread_pct": 17.6,
   "match": "exact"
  },
  {
@@ -1116,18 +1116,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:8719514327160",
-  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
-  "prices": {
-   "k_rauta_fi": 134.0,
-   "power_fi": 118.0
-  },
-  "min": 118.0,
-  "max": 134.0,
-  "spread_pct": 13.6,
-  "match": "exact"
- },
- {
   "key": "ean:7333394035536",
   "name": "Jaakaappi Electrolux Ers3De39W Valkoinen",
   "prices": {
@@ -1212,18 +1200,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 15.5
-  },
-  "min": 13.95,
-  "max": 15.5,
-  "spread_pct": 11.1,
-  "match": "exact"
- },
- {
   "key": "ean:4008496550739",
   "name": "Akkuparisto Varta Power C 3000Mah Ladattava 2Kpl",
   "prices": {
@@ -1260,6 +1236,30 @@
   "match": "exact"
  },
  {
+  "key": "ean:5708516827931",
+  "name": "Keittiohana Damixa 7408187 Silhouet Pkv Kupari",
+  "prices": {
+   "k_rauta_fi": 359.0,
+   "power_fi": 394.9
+  },
+  "min": 359.0,
+  "max": 394.9,
+  "spread_pct": 10.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:5708516827924",
+  "name": "Keittiohana Damixa Silhouet 7408179 Pkv Harjattu Messinki",
+  "prices": {
+   "k_rauta_fi": 359.0,
+   "power_fi": 394.9
+  },
+  "min": 359.0,
+  "max": 394.9,
+  "spread_pct": 10.0,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138838",
   "name": "Allas Stala Lagom 18 50 Kannas Ruostumaton Teras",
   "prices": {
@@ -1284,15 +1284,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:6417791138791",
-  "name": "Allas Stala Ceg40 50B Komposiitti",
+  "key": "ean:7333394014166",
+  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Xr Teras",
   "prices": {
-   "k_rauta_fi": 349.0,
-   "power_fi": 323.99
+   "k_rauta_fi": 599.0,
+   "power_fi": 649.0
   },
-  "min": 323.99,
-  "max": 349.0,
-  "spread_pct": 7.7,
+  "min": 599.0,
+  "max": 649.0,
+  "spread_pct": 8.3,
   "match": "exact"
  },
  {
@@ -1365,30 +1365,6 @@
   "min": 83.9,
   "max": 89.0,
   "spread_pct": 6.1,
-  "match": "exact"
- },
- {
-  "key": "ean:5708516827931",
-  "name": "Keittiohana Damixa 7408187 Silhouet Pkv Kupari",
-  "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 339.11
-  },
-  "min": 339.11,
-  "max": 359.0,
-  "spread_pct": 5.9,
-  "match": "exact"
- },
- {
-  "key": "ean:5708516827924",
-  "name": "Keittiohana Damixa Silhouet 7408179 Pkv Harjattu Messinki",
-  "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 339.11
-  },
-  "min": 339.11,
-  "max": 359.0,
-  "spread_pct": 5.9,
   "match": "exact"
  },
  {
@@ -1476,6 +1452,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:8719514327160",
+  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
+  "prices": {
+   "k_rauta_fi": 134.0,
+   "power_fi": 139.0
+  },
+  "min": 134.0,
+  "max": 139.0,
+  "spread_pct": 3.7,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791137015",
   "name": "Allas Stala Rst Pyykki P59071U Tason Paalle",
   "prices": {
@@ -1509,6 +1497,18 @@
   "min": 194.0,
   "max": 199.99,
   "spread_pct": 3.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:3838997911354",
+  "name": "Keittioallas Alveus Atrox 30 Carbon Komposiitti",
+  "prices": {
+   "k_rauta_fi": 399.0,
+   "power_fi": 389.0
+  },
+  "min": 389.0,
+  "max": 399.0,
+  "spread_pct": 2.6,
   "match": "exact"
  },
  {
