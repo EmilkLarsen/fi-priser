@@ -1,12 +1,12 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "chains": {
   "byggmax_fi": {
-   "products": 11657,
-   "price_changes": 0,
+   "products": 11655,
+   "price_changes": 11,
    "suspicious_changes": 0,
-   "expired": 1,
-   "seconds": 5933.6
+   "expired": 2,
+   "seconds": 5568.6
   }
  }
 }
