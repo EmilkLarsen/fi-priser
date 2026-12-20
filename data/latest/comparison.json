@@ -912,18 +912,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.8
-  },
-  "min": 13.95,
-  "max": 16.8,
-  "spread_pct": 20.4,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138821",
   "name": "Keittioallas Stala Lagom 18 34 Rst",
   "prices": {
@@ -1077,6 +1065,18 @@
   "min": 424.0,
   "max": 489.0,
   "spread_pct": 15.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.0
+  },
+  "min": 13.95,
+  "max": 16.0,
+  "spread_pct": 14.7,
   "match": "exact"
  },
  {
