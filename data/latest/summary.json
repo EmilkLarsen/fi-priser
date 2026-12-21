@@ -3,11 +3,7 @@
  "total_rows": 69218,
  "chains": {
   "k_rauta_fi": {
-   "products": 26042,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 18059.3
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   "byggmax_fi": {
    "products": 11642,
