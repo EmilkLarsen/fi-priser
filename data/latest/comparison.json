@@ -504,6 +504,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:8719514327160",
+  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
+  "prices": {
+   "k_rauta_fi": 134.0,
+   "power_fi": 101.0
+  },
+  "min": 101.0,
+  "max": 134.0,
+  "spread_pct": 32.7,
+  "match": "exact"
+ },
+ {
   "key": "ean:3838782734847",
   "name": "Jaakaappipakastin Upo Ucn62Ew Valkoinen",
   "prices": {
@@ -549,18 +561,6 @@
   "min": 399.0,
   "max": 529.0,
   "spread_pct": 32.6,
-  "match": "exact"
- },
- {
-  "key": "ean:7332543996384",
-  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
-  "prices": {
-   "k_rauta_fi": 649.0,
-   "power_fi": 499.0
-  },
-  "min": 499.0,
-  "max": 649.0,
-  "spread_pct": 30.1,
   "match": "exact"
  },
  {
@@ -804,18 +804,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394014166",
-  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Xr Teras",
-  "prices": {
-   "k_rauta_fi": 599.0,
-   "power_fi": 483.85
-  },
-  "min": 483.85,
-  "max": 599.0,
-  "spread_pct": 23.8,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138791",
   "name": "Allas Stala Ceg40 50B Komposiitti",
   "prices": {
@@ -948,18 +936,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394014418",
-  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Wr Valkoinen",
-  "prices": {
-   "k_rauta_fi": 569.0,
-   "power_fi": 476.29
-  },
-  "min": 476.29,
-  "max": 569.0,
-  "spread_pct": 19.5,
-  "match": "exact"
- },
- {
   "key": "ean:6438171902764",
   "name": "Hiilisuodatin Savo Hs 50",
   "prices": {
@@ -1056,6 +1032,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7332543996384",
+  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
+  "prices": {
+   "k_rauta_fi": 649.0,
+   "power_fi": 559.0
+  },
+  "min": 559.0,
+  "max": 649.0,
+  "spread_pct": 16.1,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394108377",
   "name": "Astianpesukone Electrolux Ess42200Sw 45Cm Valkoinen",
   "prices": {
@@ -1065,18 +1053,6 @@
   "min": 424.0,
   "max": 489.0,
   "spread_pct": 15.3,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.0
-  },
-  "min": 13.95,
-  "max": 16.0,
-  "spread_pct": 14.7,
   "match": "exact"
  },
  {
@@ -1125,6 +1101,18 @@
   "min": 219.0,
   "max": 249.99,
   "spread_pct": 14.2,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394014418",
+  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Wr Valkoinen",
+  "prices": {
+   "k_rauta_fi": 569.0,
+   "power_fi": 499.0
+  },
+  "min": 499.0,
+  "max": 569.0,
+  "spread_pct": 14.0,
   "match": "exact"
  },
  {
@@ -1296,6 +1284,30 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394014166",
+  "name": "Jaakaappi Pakastin Electrolux Lnb1Le34Xr Teras",
+  "prices": {
+   "k_rauta_fi": 599.0,
+   "power_fi": 649.0
+  },
+  "min": 599.0,
+  "max": 649.0,
+  "spread_pct": 8.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 15.0
+  },
+  "min": 13.95,
+  "max": 15.0,
+  "spread_pct": 7.5,
+  "match": "exact"
+ },
+ {
   "key": "ean:3838782511677",
   "name": "Erillisuuni Upo Os737Wg Valkoinen",
   "prices": {
@@ -1449,18 +1461,6 @@
   "min": 639.0,
   "max": 664.0,
   "spread_pct": 3.9,
-  "match": "exact"
- },
- {
-  "key": "ean:8719514327160",
-  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
-  "prices": {
-   "k_rauta_fi": 134.0,
-   "power_fi": 139.0
-  },
-  "min": 134.0,
-  "max": 139.0,
-  "spread_pct": 3.7,
   "match": "exact"
  },
  {
