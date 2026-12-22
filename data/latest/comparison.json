@@ -504,18 +504,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:8719514327160",
-  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
-  "prices": {
-   "k_rauta_fi": 134.0,
-   "power_fi": 101.0
-  },
-  "min": 101.0,
-  "max": 134.0,
-  "spread_pct": 32.7,
-  "match": "exact"
- },
- {
   "key": "ean:3838782734847",
   "name": "Jaakaappipakastin Upo Ucn62Ew Valkoinen",
   "prices": {
@@ -609,6 +597,18 @@
   "min": 279.0,
   "max": 359.0,
   "spread_pct": 28.7,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 17.9
+  },
+  "min": 13.95,
+  "max": 17.9,
+  "spread_pct": 28.3,
   "match": "exact"
  },
  {
@@ -1032,18 +1032,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543996384",
-  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
-  "prices": {
-   "k_rauta_fi": 649.0,
-   "power_fi": 559.0
-  },
-  "min": 559.0,
-  "max": 649.0,
-  "spread_pct": 16.1,
-  "match": "exact"
- },
- {
   "key": "ean:7333394108377",
   "name": "Astianpesukone Electrolux Ess42200Sw 45Cm Valkoinen",
   "prices": {
@@ -1053,6 +1041,18 @@
   "min": 424.0,
   "max": 489.0,
   "spread_pct": 15.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7332543996384",
+  "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
+  "prices": {
+   "k_rauta_fi": 649.0,
+   "power_fi": 564.0
+  },
+  "min": 564.0,
+  "max": 649.0,
+  "spread_pct": 15.1,
   "match": "exact"
  },
  {
@@ -1296,18 +1296,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 15.0
-  },
-  "min": 13.95,
-  "max": 15.0,
-  "spread_pct": 7.5,
-  "match": "exact"
- },
- {
   "key": "ean:3838782511677",
   "name": "Erillisuuni Upo Os737Wg Valkoinen",
   "prices": {
@@ -1461,6 +1449,18 @@
   "min": 639.0,
   "max": 664.0,
   "spread_pct": 3.9,
+  "match": "exact"
+ },
+ {
+  "key": "ean:8719514327160",
+  "name": "Kattovalaisin Philips Superslim 36W 27K Musta",
+  "prices": {
+   "k_rauta_fi": 134.0,
+   "power_fi": 139.0
+  },
+  "min": 134.0,
+  "max": 139.0,
+  "spread_pct": 3.7,
   "match": "exact"
  },
  {
