@@ -708,6 +708,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7332543732685",
+  "name": "Astianpesukone Electrolux Esa12100Sw 45Cm Valkoinen",
+  "prices": {
+   "k_rauta_fi": 479.0,
+   "power_fi": 379.0
+  },
+  "min": 379.0,
+  "max": 479.0,
+  "spread_pct": 26.4,
+  "match": "exact"
+ },
+ {
   "key": "ean:4008496884223",
   "name": "Alkaliparisto Varta 2Kpl Aaaa",
   "prices": {
@@ -741,18 +753,6 @@
   "min": 237.0,
   "max": 299.0,
   "spread_pct": 26.2,
-  "match": "exact"
- },
- {
-  "key": "ean:5708516815419",
-  "name": "Keittiohana Damixa Pine 17061",
-  "prices": {
-   "k_rauta_fi": 191.29,
-   "power_fi": 240.0
-  },
-  "min": 191.29,
-  "max": 240.0,
-  "spread_pct": 25.5,
   "match": "exact"
  },
  {
@@ -933,6 +933,18 @@
   "min": 450.0,
   "max": 539.0,
   "spread_pct": 19.8,
+  "match": "exact"
+ },
+ {
+  "key": "ean:5708516815419",
+  "name": "Keittiohana Damixa Pine 17061",
+  "prices": {
+   "k_rauta_fi": 191.29,
+   "power_fi": 226.99
+  },
+  "min": 191.29,
+  "max": 226.99,
+  "spread_pct": 18.7,
   "match": "exact"
  },
  {
@@ -1236,30 +1248,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:5708516827931",
-  "name": "Keittiohana Damixa 7408187 Silhouet Pkv Kupari",
-  "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 394.9
-  },
-  "min": 359.0,
-  "max": 394.9,
-  "spread_pct": 10.0,
-  "match": "exact"
- },
- {
-  "key": "ean:5708516827924",
-  "name": "Keittiohana Damixa Silhouet 7408179 Pkv Harjattu Messinki",
-  "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 394.9
-  },
-  "min": 359.0,
-  "max": 394.9,
-  "spread_pct": 10.0,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138838",
   "name": "Allas Stala Lagom 18 50 Kannas Ruostumaton Teras",
   "prices": {
@@ -1329,18 +1317,6 @@
   "min": 14.0,
   "max": 14.95,
   "spread_pct": 6.8,
-  "match": "exact"
- },
- {
-  "key": "ean:7332543732685",
-  "name": "Astianpesukone Electrolux Esa12100Sw 45Cm Valkoinen",
-  "prices": {
-   "k_rauta_fi": 479.0,
-   "power_fi": 449.0
-  },
-  "min": 449.0,
-  "max": 479.0,
-  "spread_pct": 6.7,
   "match": "exact"
  },
  {
@@ -1521,6 +1497,30 @@
   "min": 264.0,
   "max": 269.99,
   "spread_pct": 2.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:5708516827931",
+  "name": "Keittiohana Damixa 7408187 Silhouet Pkv Kupari",
+  "prices": {
+   "k_rauta_fi": 359.0,
+   "power_fi": 366.66
+  },
+  "min": 359.0,
+  "max": 366.66,
+  "spread_pct": 2.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:5708516827924",
+  "name": "Keittiohana Damixa Silhouet 7408179 Pkv Harjattu Messinki",
+  "prices": {
+   "k_rauta_fi": 359.0,
+   "power_fi": 366.66
+  },
+  "min": 359.0,
+  "max": 366.66,
+  "spread_pct": 2.1,
   "match": "exact"
  },
  {
