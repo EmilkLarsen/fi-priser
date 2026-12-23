@@ -2,7 +2,11 @@
  "date": "2026-12-23",
  "chains": {
   "power_fi": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "products": 34126,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 58,
+   "seconds": 15507.6
   }
  }
 }
