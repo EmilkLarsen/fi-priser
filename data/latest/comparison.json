@@ -228,18 +228,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394146386",
-  "name": "Jaakaappi Electrolux Lfs3Se82R",
-  "prices": {
-   "k_rauta_fi": 699.0,
-   "power_fi": 479.0
-  },
-  "min": 479.0,
-  "max": 699.0,
-  "spread_pct": 45.9,
-  "match": "exact"
- },
- {
   "key": "ean:4211125589288",
   "name": "Heratysvalo Beurer Wl75 225X185Mm 2000Lux",
   "prices": {
@@ -248,18 +236,6 @@
   },
   "min": 125.0,
   "max": 179.0,
-  "spread_pct": 43.2,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394025216",
-  "name": "Keittotaso Electrolux Hoi630Mf 60Cm Induktio",
-  "prices": {
-   "k_rauta_fi": 489.0,
-   "power_fi": 341.47
-  },
-  "min": 341.47,
-  "max": 489.0,
   "spread_pct": 43.2,
   "match": "exact"
  },
@@ -288,18 +264,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394144788",
-  "name": "Kalusteuuni Electrolux Copp10K Pyrolyysi",
-  "prices": {
-   "k_rauta_fi": 639.0,
-   "power_fi": 449.0
-  },
-  "min": 449.0,
-  "max": 639.0,
-  "spread_pct": 42.3,
-  "match": "exact"
- },
- {
   "key": "ean:6970229250316",
   "name": "Kirkasvalolamppu Beurer Tl95 475X300Mm 13000Lux",
   "prices": {
@@ -312,30 +276,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394013770",
-  "name": "Keittotaso Electrolux Hhhb760S 68Cm Induktio Liesituulettimella",
-  "prices": {
-   "k_rauta_fi": 1649.0,
-   "power_fi": 1169.0
-  },
-  "min": 1169.0,
-  "max": 1649.0,
-  "spread_pct": 41.1,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394146805",
-  "name": "Jaakaappi Electrolux Lxs3Se82R Integroitava",
-  "prices": {
-   "k_rauta_fi": 649.0,
-   "power_fi": 463.0
-  },
-  "min": 463.0,
-  "max": 649.0,
-  "spread_pct": 40.2,
-  "match": "exact"
- },
- {
   "key": "ean:7333394108568",
   "name": "Astianpesukone Electrolux Eea27200L 60Cm Integroitava",
   "prices": {
@@ -345,6 +285,18 @@
   "min": 499.0,
   "max": 699.0,
   "spread_pct": 40.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394146805",
+  "name": "Jaakaappi Electrolux Lxs3Se82R Integroitava",
+  "prices": {
+   "k_rauta_fi": 649.0,
+   "power_fi": 465.0
+  },
+  "min": 465.0,
+  "max": 649.0,
+  "spread_pct": 39.6,
   "match": "exact"
  },
  {
@@ -372,26 +324,14 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543983094",
-  "name": "Keittotaso Electrolux Hoi336F 30Cm Induktio",
+  "key": "ean:7333394146386",
+  "name": "Jaakaappi Electrolux Lfs3Se82R",
   "prices": {
-   "k_rauta_fi": 349.0,
-   "power_fi": 254.0
+   "k_rauta_fi": 699.0,
+   "power_fi": 509.0
   },
-  "min": 254.0,
-  "max": 349.0,
-  "spread_pct": 37.4,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394139890",
-  "name": "Induktiotasoliesituuletin Electrolux Hhob6T0C",
-  "prices": {
-   "k_rauta_fi": 1399.0,
-   "power_fi": 1019.0
-  },
-  "min": 1019.0,
-  "max": 1399.0,
+  "min": 509.0,
+  "max": 699.0,
   "spread_pct": 37.3,
   "match": "exact"
  },
@@ -648,18 +588,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394131849",
-  "name": "Jaakaappi Pakastin Electrolux Ena7Ne18S Integroitava",
-  "prices": {
-   "k_rauta_fi": 899.0,
-   "power_fi": 706.0
-  },
-  "min": 706.0,
-  "max": 899.0,
-  "spread_pct": 27.3,
-  "match": "exact"
- },
- {
   "key": "ean:4008496559312",
   "name": "Alkaliparisto Varta Longlife Power C 2Kpl",
   "prices": {
@@ -732,18 +660,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543740246",
-  "name": "Jaakaappi Electrolux Lxb1Ae13W0 Valkoinen",
-  "prices": {
-   "k_rauta_fi": 299.0,
-   "power_fi": 237.0
-  },
-  "min": 237.0,
-  "max": 299.0,
-  "spread_pct": 26.2,
-  "match": "exact"
- },
- {
   "key": "ean:8720169265608",
   "name": "Aurinkokennovalaisin Philips Fyve 200Lm 2700K 15W Musta",
   "prices": {
@@ -792,18 +708,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543738366",
-  "name": "Astianpesukone Electrolux Eeq42200L 45Cm Integroitava",
-  "prices": {
-   "k_rauta_fi": 579.0,
-   "power_fi": 467.0
-  },
-  "min": 467.0,
-  "max": 579.0,
-  "spread_pct": 24.0,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138791",
   "name": "Allas Stala Ceg40 50B Komposiitti",
   "prices": {
@@ -813,6 +717,18 @@
   "min": 349.0,
   "max": 430.0,
   "spread_pct": 23.2,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394025216",
+  "name": "Keittotaso Electrolux Hoi630Mf 60Cm Induktio",
+  "prices": {
+   "k_rauta_fi": 489.0,
+   "power_fi": 399.0
+  },
+  "min": 399.0,
+  "max": 489.0,
+  "spread_pct": 22.6,
   "match": "exact"
  },
  {
@@ -852,18 +768,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543740123",
-  "name": "Jaakaappi Electrolux Lxb1Se11W0 Valkoinen",
-  "prices": {
-   "k_rauta_fi": 309.0,
-   "power_fi": 254.0
-  },
-  "min": 254.0,
-  "max": 309.0,
-  "spread_pct": 21.7,
-  "match": "exact"
- },
- {
   "key": "ean:6970229250293",
   "name": "Kirkasvalolamppu Beurer Tl85 450X300Mm 12000Lux",
   "prices": {
@@ -888,6 +792,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394139890",
+  "name": "Induktiotasoliesituuletin Electrolux Hhob6T0C",
+  "prices": {
+   "k_rauta_fi": 1399.0,
+   "power_fi": 1699.0
+  },
+  "min": 1399.0,
+  "max": 1699.0,
+  "spread_pct": 21.4,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394159997",
   "name": "Jaakaappi Electrolux Era7De18S Integroitava",
   "prices": {
@@ -897,6 +813,18 @@
   "min": 783.0,
   "max": 949.0,
   "spread_pct": 21.2,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7332543484188",
+  "name": "Keittotaso Electrolux Hoc620F 60Cm Keraaminen",
+  "prices": {
+   "k_rauta_fi": 279.0,
+   "power_fi": 337.0
+  },
+  "min": 279.0,
+  "max": 337.0,
+  "spread_pct": 20.8,
   "match": "exact"
  },
  {
@@ -924,15 +852,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394109152",
-  "name": "Astianpesukone Electrolux Ess42200Sx 45Cm Teras",
+  "key": "ean:7333394131849",
+  "name": "Jaakaappi Pakastin Electrolux Ena7Ne18S Integroitava",
   "prices": {
-   "k_rauta_fi": 539.0,
-   "power_fi": 450.0
+   "k_rauta_fi": 899.0,
+   "power_fi": 754.0
   },
-  "min": 450.0,
-  "max": 539.0,
-  "spread_pct": 19.8,
+  "min": 754.0,
+  "max": 899.0,
+  "spread_pct": 19.2,
   "match": "exact"
  },
  {
@@ -984,18 +912,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:6970229250545",
-  "name": "Kirkasvalolamppu Beurer Tl35 155X250Mm 10000Lux",
-  "prices": {
-   "k_rauta_fi": 69.9,
-   "power_fi": 59.0
-  },
-  "min": 59.0,
-  "max": 69.9,
-  "spread_pct": 18.5,
-  "match": "exact"
- },
- {
   "key": "ean:6417791162314",
   "name": "Jatelajittelu Biokansi Vaihtosuodatin X4",
   "prices": {
@@ -1020,6 +936,30 @@
   "match": "exact"
  },
  {
+  "key": "ean:7332543983094",
+  "name": "Keittotaso Electrolux Hoi336F 30Cm Induktio",
+  "prices": {
+   "k_rauta_fi": 349.0,
+   "power_fi": 299.0
+  },
+  "min": 299.0,
+  "max": 349.0,
+  "spread_pct": 16.7,
+  "match": "exact"
+ },
+ {
+  "key": "ean:6970229250545",
+  "name": "Kirkasvalolamppu Beurer Tl35 155X250Mm 10000Lux",
+  "prices": {
+   "k_rauta_fi": 69.9,
+   "power_fi": 59.99
+  },
+  "min": 59.99,
+  "max": 69.9,
+  "spread_pct": 16.5,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394035543",
   "name": "Jaakaappi Electrolux Ers3De39K Matta Musta",
   "prices": {
@@ -1041,18 +981,6 @@
   "min": 153.99,
   "max": 179.0,
   "spread_pct": 16.2,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394108377",
-  "name": "Astianpesukone Electrolux Ess42200Sw 45Cm Valkoinen",
-  "prices": {
-   "k_rauta_fi": 489.0,
-   "power_fi": 424.0
-  },
-  "min": 424.0,
-  "max": 489.0,
-  "spread_pct": 15.3,
   "match": "exact"
  },
  {
@@ -1248,6 +1176,54 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394035550",
+  "name": "Jaakaappi Electrolux Ers3De39X Teras",
+  "prices": {
+   "k_rauta_fi": 639.0,
+   "power_fi": 699.0
+  },
+  "min": 639.0,
+  "max": 699.0,
+  "spread_pct": 9.4,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394144788",
+  "name": "Kalusteuuni Electrolux Copp10K Pyrolyysi",
+  "prices": {
+   "k_rauta_fi": 639.0,
+   "power_fi": 699.0
+  },
+  "min": 639.0,
+  "max": 699.0,
+  "spread_pct": 9.4,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394013770",
+  "name": "Keittotaso Electrolux Hhhb760S 68Cm Induktio Liesituulettimella",
+  "prices": {
+   "k_rauta_fi": 1649.0,
+   "power_fi": 1799.0
+  },
+  "min": 1649.0,
+  "max": 1799.0,
+  "spread_pct": 9.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394108377",
+  "name": "Astianpesukone Electrolux Ess42200Sw 45Cm Valkoinen",
+  "prices": {
+   "k_rauta_fi": 489.0,
+   "power_fi": 449.0
+  },
+  "min": 449.0,
+  "max": 489.0,
+  "spread_pct": 8.9,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394080147",
   "name": "Aktiivihiilisuodatin Electrolux Mcfb82St",
   "prices": {
@@ -1269,6 +1245,18 @@
   "min": 599.0,
   "max": 649.0,
   "spread_pct": 8.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7332543740246",
+  "name": "Jaakaappi Electrolux Lxb1Ae13W0 Valkoinen",
+  "prices": {
+   "k_rauta_fi": 299.0,
+   "power_fi": 279.0
+  },
+  "min": 279.0,
+  "max": 299.0,
+  "spread_pct": 7.2,
   "match": "exact"
  },
  {
@@ -1320,18 +1308,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7332543484188",
-  "name": "Keittotaso Electrolux Hoc620F 60Cm Keraaminen",
-  "prices": {
-   "k_rauta_fi": 279.0,
-   "power_fi": 262.0
-  },
-  "min": 262.0,
-  "max": 279.0,
-  "spread_pct": 6.5,
-  "match": "exact"
- },
- {
   "key": "ean:4054278975818",
   "name": "Hoyrypesuri Karcher Sc 1",
   "prices": {
@@ -1353,6 +1329,18 @@
   "min": 259.99,
   "max": 275.0,
   "spread_pct": 5.8,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7332543738366",
+  "name": "Astianpesukone Electrolux Eeq42200L 45Cm Integroitava",
+  "prices": {
+   "k_rauta_fi": 579.0,
+   "power_fi": 549.0
+  },
+  "min": 549.0,
+  "max": 579.0,
+  "spread_pct": 5.5,
   "match": "exact"
  },
  {
@@ -1416,18 +1404,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394035550",
-  "name": "Jaakaappi Electrolux Ers3De39X Teras",
-  "prices": {
-   "k_rauta_fi": 639.0,
-   "power_fi": 664.0
-  },
-  "min": 639.0,
-  "max": 664.0,
-  "spread_pct": 3.9,
-  "match": "exact"
- },
- {
   "key": "ean:6417791137015",
   "name": "Allas Stala Rst Pyykki P59071U Tason Paalle",
   "prices": {
@@ -1436,6 +1412,18 @@
   },
   "min": 364.0,
   "max": 376.0,
+  "spread_pct": 3.3,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7332543740123",
+  "name": "Jaakaappi Electrolux Lxb1Se11W0 Valkoinen",
+  "prices": {
+   "k_rauta_fi": 309.0,
+   "power_fi": 299.0
+  },
+  "min": 299.0,
+  "max": 309.0,
   "spread_pct": 3.3,
   "match": "exact"
  },
@@ -1521,6 +1509,18 @@
   "min": 409.0,
   "max": 416.99,
   "spread_pct": 2.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394109152",
+  "name": "Astianpesukone Electrolux Ess42200Sx 45Cm Teras",
+  "prices": {
+   "k_rauta_fi": 539.0,
+   "power_fi": 529.0
+  },
+  "min": 529.0,
+  "max": 539.0,
+  "spread_pct": 1.9,
   "match": "exact"
  },
  {
