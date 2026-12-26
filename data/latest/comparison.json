@@ -528,18 +528,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 17.9
-  },
-  "min": 13.95,
-  "max": 17.9,
-  "spread_pct": 28.3,
-  "match": "exact"
- },
- {
   "key": "ean:6417791162307",
   "name": "Jatelajittelu Biokansi 10L Astiaan 23X17845Cm Y1240",
   "prices": {
@@ -660,6 +648,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 17.5
+  },
+  "min": 13.95,
+  "max": 17.5,
+  "spread_pct": 25.4,
+  "match": "exact"
+ },
+ {
   "key": "ean:8720169265608",
   "name": "Aurinkokennovalaisin Philips Fyve 200Lm 2700K 15W Musta",
   "prices": {
@@ -756,18 +756,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.99
-  },
-  "min": 13.95,
-  "max": 16.99,
-  "spread_pct": 21.8,
-  "match": "exact"
- },
- {
   "key": "ean:6970229250293",
   "name": "Kirkasvalolamppu Beurer Tl85 450X300Mm 12000Lux",
   "prices": {
@@ -828,6 +816,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.8
+  },
+  "min": 13.95,
+  "max": 16.8,
+  "spread_pct": 20.4,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791138821",
   "name": "Keittioallas Stala Lagom 18 34 Rst",
   "prices": {
@@ -856,11 +856,11 @@
   "name": "Jaakaappi Pakastin Electrolux Ena7Ne18S Integroitava",
   "prices": {
    "k_rauta_fi": 899.0,
-   "power_fi": 754.0
+   "power_fi": 749.0
   },
-  "min": 754.0,
+  "min": 749.0,
   "max": 899.0,
-  "spread_pct": 19.2,
+  "spread_pct": 20.0,
   "match": "exact"
  },
  {
