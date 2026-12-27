@@ -900,18 +900,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.5
-  },
-  "min": 13.95,
-  "max": 16.5,
-  "spread_pct": 18.3,
-  "match": "exact"
- },
- {
   "key": "ean:6417791162314",
   "name": "Jatelajittelu Biokansi Vaihtosuodatin X4",
   "prices": {
@@ -981,6 +969,18 @@
   "min": 153.99,
   "max": 179.0,
   "spread_pct": 16.2,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.2
+  },
+  "min": 13.95,
+  "max": 16.2,
+  "spread_pct": 16.1,
   "match": "exact"
  },
  {
