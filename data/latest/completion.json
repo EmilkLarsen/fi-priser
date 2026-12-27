@@ -3,15 +3,15 @@
  "detail": {
   "byggmax_fi": {
    "rows": 5845,
-   "complete": false
+   "complete": true
   },
   "k_rauta_fi": {
-   "rows": 28583,
+   "rows": 28585,
    "complete": false
   },
   "power_fi": {
-   "rows": 34672,
-   "complete": false
+   "rows": 34634,
+   "complete": true
   }
  }
 }
