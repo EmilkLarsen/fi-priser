@@ -648,18 +648,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 17.5
-  },
-  "min": 13.95,
-  "max": 17.5,
-  "spread_pct": 25.4,
-  "match": "exact"
- },
- {
   "key": "ean:8720169265608",
   "name": "Aurinkokennovalaisin Philips Fyve 200Lm 2700K 15W Musta",
   "prices": {
@@ -756,6 +744,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.99
+  },
+  "min": 13.95,
+  "max": 16.99,
+  "spread_pct": 21.8,
+  "match": "exact"
+ },
+ {
   "key": "ean:6970229250293",
   "name": "Kirkasvalolamppu Beurer Tl85 450X300Mm 12000Lux",
   "prices": {
@@ -813,18 +813,6 @@
   "min": 279.0,
   "max": 337.0,
   "spread_pct": 20.8,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.8
-  },
-  "min": 13.95,
-  "max": 16.8,
-  "spread_pct": 20.4,
   "match": "exact"
  },
  {
@@ -912,6 +900,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.5
+  },
+  "min": 13.95,
+  "max": 16.5,
+  "spread_pct": 18.3,
+  "match": "exact"
+ },
+ {
   "key": "ean:6417791162314",
   "name": "Jatelajittelu Biokansi Vaihtosuodatin X4",
   "prices": {
@@ -993,6 +993,18 @@
   "min": 564.0,
   "max": 649.0,
   "spread_pct": 15.1,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394109152",
+  "name": "Astianpesukone Electrolux Ess42200Sx 45Cm Teras",
+  "prices": {
+   "k_rauta_fi": 539.0,
+   "power_fi": 469.0
+  },
+  "min": 469.0,
+  "max": 539.0,
+  "spread_pct": 14.9,
   "match": "exact"
  },
  {
@@ -1509,18 +1521,6 @@
   "min": 409.0,
   "max": 416.99,
   "spread_pct": 2.0,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394109152",
-  "name": "Astianpesukone Electrolux Ess42200Sx 45Cm Teras",
-  "prices": {
-   "k_rauta_fi": 539.0,
-   "power_fi": 529.0
-  },
-  "min": 529.0,
-  "max": 539.0,
-  "spread_pct": 1.9,
   "match": "exact"
  },
  {
