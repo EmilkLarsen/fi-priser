@@ -3,10 +3,10 @@
  "chains": {
   "byggmax_fi": {
    "products": 11591,
-   "price_changes": 0,
+   "price_changes": 3,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 5259.5
+   "seconds": 5262.2
   }
  }
 }
