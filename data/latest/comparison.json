@@ -444,42 +444,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:7333394118949",
-  "name": "Kalusteuuni Electrolux Cob402V Valkoinen",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 399.0
-  },
-  "min": 399.0,
-  "max": 529.0,
-  "spread_pct": 32.6,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394115382",
-  "name": "Kalusteuuni Electrolux Cob402X Teras",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 399.0
-  },
-  "min": 399.0,
-  "max": 529.0,
-  "spread_pct": 32.6,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394115580",
-  "name": "Kalusteuuni Electrolux Cob500B Musta",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 399.0
-  },
-  "min": 399.0,
-  "max": 529.0,
-  "spread_pct": 32.6,
-  "match": "exact"
- },
- {
   "key": "ean:7332543982950",
   "name": "Keittotaso Electrolux Hoc336F 30Cm Keraaminen",
   "prices": {
@@ -516,15 +480,15 @@
   "match": "exact"
  },
  {
-  "key": "ean:3838782780400",
-  "name": "Keittotaso Upo Ui6421Bc Induktio",
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
   "prices": {
-   "k_rauta_fi": 359.0,
-   "power_fi": 279.0
+   "k_rauta_fi": 13.95,
+   "power_fi": 17.9
   },
-  "min": 279.0,
-  "max": 359.0,
-  "spread_pct": 28.7,
+  "min": 13.95,
+  "max": 17.9,
+  "spread_pct": 28.3,
   "match": "exact"
  },
  {
@@ -657,6 +621,18 @@
   "min": 39.9,
   "max": 49.95,
   "spread_pct": 25.2,
+  "match": "exact"
+ },
+ {
+  "key": "ean:3838782511653",
+  "name": "Erillisuuni Upo O717W Valkoinen",
+  "prices": {
+   "k_rauta_fi": 349.0,
+   "power_fi": 279.0
+  },
+  "min": 279.0,
+  "max": 349.0,
+  "spread_pct": 25.1,
   "match": "exact"
  },
  {
@@ -972,18 +948,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.2
-  },
-  "min": 13.95,
-  "max": 16.2,
-  "spread_pct": 16.1,
-  "match": "exact"
- },
- {
   "key": "ean:7332543996384",
   "name": "Jaakaappi Pakastin Electrolux Lnt6Me32W2 Valkoinen",
   "prices": {
@@ -1056,6 +1020,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394115580",
+  "name": "Kalusteuuni Electrolux Cob500B Musta",
+  "prices": {
+   "k_rauta_fi": 529.0,
+   "power_fi": 599.0
+  },
+  "min": 529.0,
+  "max": 599.0,
+  "spread_pct": 13.2,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394035536",
   "name": "Jaakaappi Electrolux Ers3De39W Valkoinen",
   "prices": {
@@ -1104,18 +1080,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:3838782511653",
-  "name": "Erillisuuni Upo O717W Valkoinen",
-  "prices": {
-   "k_rauta_fi": 349.0,
-   "power_fi": 390.0
-  },
-  "min": 349.0,
-  "max": 390.0,
-  "spread_pct": 11.7,
-  "match": "exact"
- },
- {
   "key": "ean:6417791138562",
   "name": "Allas Stala Lyria L40 40 Rst",
   "prices": {
@@ -1160,6 +1124,18 @@
   },
   "min": 8.95,
   "max": 9.9,
+  "spread_pct": 10.6,
+  "match": "exact"
+ },
+ {
+  "key": "ean:3838782780400",
+  "name": "Keittotaso Upo Ui6421Bc Induktio",
+  "prices": {
+   "k_rauta_fi": 359.0,
+   "power_fi": 397.0
+  },
+  "min": 359.0,
+  "max": 397.0,
   "spread_pct": 10.6,
   "match": "exact"
  },
@@ -1413,6 +1389,30 @@
   "min": 1249.0,
   "max": 1299.0,
   "spread_pct": 4.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394118949",
+  "name": "Kalusteuuni Electrolux Cob402V Valkoinen",
+  "prices": {
+   "k_rauta_fi": 529.0,
+   "power_fi": 549.99
+  },
+  "min": 529.0,
+  "max": 549.99,
+  "spread_pct": 4.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:7333394115382",
+  "name": "Kalusteuuni Electrolux Cob402X Teras",
+  "prices": {
+   "k_rauta_fi": 529.0,
+   "power_fi": 549.0
+  },
+  "min": 529.0,
+  "max": 549.0,
+  "spread_pct": 3.8,
   "match": "exact"
  },
  {
