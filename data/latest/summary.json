@@ -1,9 +1,13 @@
 {
  "date": "2026-12-28",
- "total_rows": 69023,
+ "total_rows": 68890,
  "chains": {
   "k_rauta_fi": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "products": 27634,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 137,
+   "seconds": 13472.7
   },
   "byggmax_fi": {
    "products": 11591,
