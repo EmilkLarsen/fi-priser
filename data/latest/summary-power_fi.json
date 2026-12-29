@@ -1,12 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "chains": {
   "power_fi": {
-   "products": 34050,
+   "products": 34054,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 50,
-   "seconds": 15482.2
+   "expired": 39,
+   "seconds": 15622.2
   }
  }
 }
