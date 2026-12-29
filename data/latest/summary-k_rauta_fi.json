@@ -1,12 +1,8 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "chains": {
   "k_rauta_fi": {
-   "products": 27634,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 137,
-   "seconds": 13472.7
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
