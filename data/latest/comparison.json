@@ -720,18 +720,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.99
-  },
-  "min": 13.95,
-  "max": 16.99,
-  "spread_pct": 21.8,
-  "match": "exact"
- },
- {
   "key": "ean:6970229250293",
   "name": "Kirkasvalolamppu Beurer Tl85 450X300Mm 12000Lux",
   "prices": {
@@ -825,6 +813,18 @@
   "min": 749.0,
   "max": 899.0,
   "spread_pct": 20.0,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.6
+  },
+  "min": 13.95,
+  "max": 16.6,
+  "spread_pct": 19.0,
   "match": "exact"
  },
  {
