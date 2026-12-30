@@ -480,18 +480,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 17.9
-  },
-  "min": 13.95,
-  "max": 17.9,
-  "spread_pct": 28.3,
-  "match": "exact"
- },
- {
   "key": "ean:6417791162307",
   "name": "Jatelajittelu Biokansi 10L Astiaan 23X17845Cm Y1240",
   "prices": {
@@ -768,6 +756,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.9
+  },
+  "min": 13.95,
+  "max": 16.9,
+  "spread_pct": 21.1,
+  "match": "exact"
+ },
+ {
   "key": "ean:7332543484188",
   "name": "Keittotaso Electrolux Hoc620F 60Cm Keraaminen",
   "prices": {
@@ -813,18 +813,6 @@
   "min": 749.0,
   "max": 899.0,
   "spread_pct": 20.0,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.6
-  },
-  "min": 13.95,
-  "max": 16.6,
-  "spread_pct": 19.0,
   "match": "exact"
  },
  {
@@ -969,6 +957,18 @@
   "min": 469.0,
   "max": 539.0,
   "spread_pct": 14.9,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.0
+  },
+  "min": 13.95,
+  "max": 16.0,
+  "spread_pct": 14.7,
   "match": "exact"
  },
  {
