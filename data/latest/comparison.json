@@ -444,6 +444,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:7333394118949",
+  "name": "Kalusteuuni Electrolux Cob402V Valkoinen",
+  "prices": {
+   "k_rauta_fi": 529.0,
+   "power_fi": 699.0
+  },
+  "min": 529.0,
+  "max": 699.0,
+  "spread_pct": 32.1,
+  "match": "exact"
+ },
+ {
   "key": "ean:7332543982950",
   "name": "Keittotaso Electrolux Hoc336F 30Cm Keraaminen",
   "prices": {
@@ -477,6 +489,18 @@
   "min": 19.0,
   "max": 24.45,
   "spread_pct": 28.7,
+  "match": "exact"
+ },
+ {
+  "key": "ean:4008496931583",
+  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 17.9
+  },
+  "min": 13.95,
+  "max": 17.9,
+  "spread_pct": 28.3,
   "match": "exact"
  },
  {
@@ -756,18 +780,6 @@
   "match": "exact"
  },
  {
-  "key": "ean:4008496931583",
-  "name": "Akkuparisto Varta Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.9
-  },
-  "min": 13.95,
-  "max": 16.9,
-  "spread_pct": 21.1,
-  "match": "exact"
- },
- {
   "key": "ean:7332543484188",
   "name": "Keittotaso Electrolux Hoc620F 60Cm Keraaminen",
   "prices": {
@@ -876,6 +888,18 @@
   "match": "exact"
  },
  {
+  "key": "ean:4008496550692",
+  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
+  "prices": {
+   "k_rauta_fi": 13.95,
+   "power_fi": 16.3
+  },
+  "min": 13.95,
+  "max": 16.3,
+  "spread_pct": 16.8,
+  "match": "exact"
+ },
+ {
   "key": "ean:7333394109831",
   "name": "Astianpesukone Electrolux Esa17200Uw 60Cm Valkoinen",
   "prices": {
@@ -957,18 +981,6 @@
   "min": 469.0,
   "max": 539.0,
   "spread_pct": 14.9,
-  "match": "exact"
- },
- {
-  "key": "ean:4008496550692",
-  "name": "Akkuparisto Varta Power Ladattava Nimh Aa 2100Mah 4Kpl",
-  "prices": {
-   "k_rauta_fi": 13.95,
-   "power_fi": 16.0
-  },
-  "min": 13.95,
-  "max": 16.0,
-  "spread_pct": 14.7,
   "match": "exact"
  },
  {
@@ -1388,18 +1400,6 @@
   },
   "min": 1249.0,
   "max": 1299.0,
-  "spread_pct": 4.0,
-  "match": "exact"
- },
- {
-  "key": "ean:7333394118949",
-  "name": "Kalusteuuni Electrolux Cob402V Valkoinen",
-  "prices": {
-   "k_rauta_fi": 529.0,
-   "power_fi": 549.99
-  },
-  "min": 529.0,
-  "max": 549.99,
   "spread_pct": 4.0,
   "match": "exact"
  },

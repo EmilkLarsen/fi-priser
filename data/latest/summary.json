@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "total_rows": 68883,
+ "date": "2026-12-31",
+ "total_rows": 68917,
  "chains": {
   "k_rauta_fi": {
    "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -10,14 +10,14 @@
    "price_changes": 1,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 6428.8
+   "seconds": 5927.3
   },
   "power_fi": {
-   "products": 34039,
+   "products": 34070,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 46,
-   "seconds": 15495.0
+   "expired": 19,
+   "seconds": 15561.8
   }
  }
 }
